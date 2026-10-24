@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VillaCraft - Zamonaviy Arxitektura & Hashamatli Uy-Joy Loyihalari</title>
+  <meta name="description" content="Zamonaviy arxitektura, premium villa qurilishi, eksklyuziv interyer va landshaft dizayni. Orzuingizdagi uyni biz bilan yarating.">
+  <meta property="og:title" content="VillaCraft - Zamonaviy Arxitektura & Villa Qurilishi">
+  <meta property="og:description" content="Premium darajadagi zamonaviy villa va kottej loyihalari.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1200&q=80">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  
+  <!-- FontAwesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navigation -->
+  <header class="site-header" id="header">
+    <div class="container header-container">
+      <a href="#home" class="logo" id="site-logo">
+        <span class="logo-icon"><i class="fa-solid fa-shapes"></i></span>
+        <span class="logo-text">Villa<span class="highlight">Craft</span></span>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" id="nav-menu">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Bosh sahifa</a></li>
+          <li><a href="#about" class="nav-link">Biz haqimizda</a></li>
+          <li><a href="#services" class="nav-link">Xizmatlar</a></li>
+          <li><a href="#projects" class="nav-link">Loyihalar</a></li>
+          <li><a href="#process" class="nav-link">Jarayon</a></li>
+          <li><a href="#testimonials" class="nav-link">Fikrlar</a></li>
+          <li><a href="#contact" class="nav-link">Bog'lanish</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#contact" class="btn btn-primary header-cta" id="header-contact-btn">
+          <i class="fa-solid fa-phone-volume"></i>
+          <span>Konsultatsiya</span>
+        </a>
+
+        <!-- Mobile Menu Toggle Button -->
+        <button class="mobile-toggle" id="mobile-toggle" aria-label="Menyuni ochish">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Drawer Menu -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-drawer-header">
+      <a href="#home" class="logo">
+        <span class="logo-icon"><i class="fa-solid fa-shapes"></i></span>
+        <span class="logo-text">Villa<span class="highlight">Craft</span></span>
+      </a>
+      <button class="drawer-close" id="drawer-close" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <ul class="mobile-nav-list">
+      <li><a href="#home" class="mobile-nav-link">Bosh sahifa</a></li>
+      <li><a href="#about" class="mobile-nav-link">Biz haqimizda</a></li>
+      <li><a href="#services" class="mobile-nav-link">Xizmatlar</a></li>
+      <li><a href="#projects" class="mobile-nav-link">Loyihalar</a></li>
+      <li><a href="#process" class="mobile-nav-link">Jarayon</a></li>
+      <li><a href="#testimonials" class="mobile-nav-link">Fikrlar</a></li>
+      <li><a href="#contact" class="mobile-nav-link">Bog'lanish</a></li>
+    </ul>
+    <div class="mobile-drawer-footer">
+      <a href="tel:+998901234567" class="mobile-contact-item">
+        <i class="fa-solid fa-phone"></i> +998 (90) 123-45-67
+      </a>
+      <a href="mailto:info@villacraft.uz" class="mobile-contact-item">
+        <i class="fa-solid fa-envelope"></i> info@villacraft.uz
+      </a>
+      <div class="mobile-socials">
+        <a href="#"><i class="fa-brands fa-telegram"></i></a>
+        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#"><i class="fa-brands fa-youtube"></i></a>
+      </div>
+    </div>
+  </div>
+  <div class="drawer-overlay" id="drawer-overlay"></div>
+
+  <!-- Hero Section -->
+  <section class="hero-section" id="home">
+    <div class="container hero-container">
+      <div class="hero-content">
+        <div class="hero-badge">
+          <span class="badge-dot"></span>
+          <span>Zamonaviy Arxitektura & Qurilish</span>
+        </div>
+        <h1 class="hero-title">
+          Orzuingizdagi <span class="text-gradient">Hashamatli</span> Villa & Uylarni Yarating
+        </h1>
+        <p class="hero-description">
+          Biz eksklyuziv arxitektura loyihalari, yuqori sifatli qurilish va zamonaviy interyer dizayni orqali individual yashash muhitini yaratamiz.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn btn-primary btn-lg" id="hero-projects-btn">
+            Loyihalarni ko'rish <i class="fa-solid fa-arrow-right"></i>
+          </a>
+          <button class="btn btn-outline btn-lg" id="hero-video-btn" onclick="openVideoModal()">
+            <span class="play-icon-box"><i class="fa-solid fa-play"></i></span>
+            <span>Videoni tomosha qilish</span>
+          </button>
+        </div>
+
+        <!-- Hero Stats -->
+        <div class="hero-stats">
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="250">0</h3>
+            <span class="stat-plus">+</span>
+            <p class="stat-label">Bajarilgan loyihalar</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="15">0</h3>
+            <span class="stat-plus">+</span>
+            <p class="stat-label">Yillik tajriba</p>
+          </div>
+          <div class="stat-divider"></div>
+          <div class="stat-item">
+            <h3 class="stat-number" data-target="99">0</h3>
+            <span class="stat-plus">%</span>
+            <p class="stat-label">Mamnun mijozlar</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="hero-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1000&q=80" 
+               alt="Zamonaviy Hashamatli Villa" 
+               class="hero-main-img" 
+               id="hero-img">
+          
+          <div class="floating-badge badge-top">
+            <div class="badge-icon"><i class="fa-solid fa-award"></i></div>
+            <div class="badge-text">
+              <strong>Premium Sifat</strong>
+              <span>A+ Energiya tejamkor</span>
+            </div>
+          </div>
+
+          <div class="floating-badge badge-bottom">
+            <div class="badge-avatar-group">
+              <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=80&q=80" alt="Mijoz">
+              <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=80&q=80" alt="Mijoz">
+              <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=80&q=80" alt="Mijoz">
+            </div>
+            <div class="badge-text">
+              <strong>500+ Oila</strong>
+              <span>Bizga ishonch bildirdi</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Logos / Trust Bar -->
+  <section class="trust-bar">
+    <div class="container trust-container">
+      <span class="trust-title">Yetakchi brendlar va hamkorlar:</span>
+      <div class="trust-logos">
+        <span class="trust-item"><i class="fa-solid fa-cubes"></i> ARCHI·PRO</span>
+        <span class="trust-item"><i class="fa-solid fa-building-columns"></i> LUXESTONE</span>
+        <span class="trust-item"><i class="fa-solid fa-compass-drafting"></i> DESIGN·LAB</span>
+        <span class="trust-item"><i class="fa-solid fa-hammer"></i> BUILD·CORP</span>
+        <span class="trust-item"><i class="fa-solid fa-gem"></i> VILLA·DECO</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about-section" id="about">
+    <div class="container about-container">
+      <div class="about-visual">
+        <div class="about-images-grid">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=800&q=80" 
+               alt="Villa Tashqi Ko'rinishi" 
+               class="about-img-1">
+          <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=600&q=80" 
+               alt="Interyer Dizayn" 
+               class="about-img-2">
+        </div>
+        <div class="experience-card">
+          <span class="exp-number">15+</span>
+          <span class="exp-text">Yillik mukammal tajriba va nufuz</span>
+        </div>
+      </div>
+
+      <div class="about-content">
+        <div class="section-tag">Biz Haqimizda</div>
+        <h2 class="section-title">
+          Arxitektura San'ati va Ilg'or Muhandislik Uyg'unligi
+        </h2>
+        <p class="section-description">
+          VillaCraft jamoasi 2011-yildan buyon individual arxitektura loyihalari, hashamatli shahar tashqarisidagi kottejlar va premium ko'chmas mulk ob'ektlarini yaratish bilan shug'ullanadi.
+        </p>
+
+        <div class="about-features">
+          <div class="about-feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+            <div>
+              <h4>Mualliflik Nazorati</h4>
+              <p>Qurilishning poydevoridan tortib xonadon to'liq topshirilgunga qadar nazorat.</p>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+            <div>
+              <h4>Ekologik & Xavfsiz Materiallar</h4>
+              <p>Evropa standartlariga javob beradigan chidamli, issiqlikni saqlovchi xomashyo.</p>
+            </div>
+          </div>
+          <div class="about-feature-item">
+            <div class="feature-icon"><i class="fa-solid fa-check"></i></div>
+            <div>
+              <h4>Kafolatlangan Muddat</h4>
+              <p>Shartnoma asosida aniq belgilangan sanalarda topshirish kafolati.</p>
+            </div>
+          </div>
+        </div>
+
+        <a href="#contact" class="btn btn-primary">Batafsil ma'lumot olish</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Section -->
+  <section class="services-section" id="services">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Bizning Xizmatlar</div>
+        <h2 class="section-title">Har Bir Tafsilotda Yuqori Professionallik</h2>
+        <p class="section-description">
+          G'oyadan to kalit topshirishgacha bo'lgan barcha bosqichlarni o'z ichiga olgan kompleks xizmatlar.
+        </p>
+      </div>
+
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-compass-drafting"></i>
+          </div>
+          <h3 class="service-title">Arxitektura Loyihalash</h3>
+          <p class="service-text">
+            Barcha muhandislik tarmoqlari, 3D vizualizatsiya va er maydoniga moslashtirilgan eksklyuziv loyihalar.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-angle-right"></i> Bosh reja va fasad dizayni</li>
+            <li><i class="fa-solid fa-angle-right"></i> 3D video animatsiya</li>
+            <li><i class="fa-solid fa-angle-right"></i> Muhandislik chizmalari</li>
+          </ul>
+        </div>
+
+        <div class="service-card highlighted">
+          <div class="service-badge">Ommabop</div>
+          <div class="service-icon-box">
+            <i class="fa-solid fa-helmet-safety"></i>
+          </div>
+          <h3 class="service-title">Premium Villa Qurilishi</h3>
+          <p class="service-text">
+            Poydevordan tomlashgacha bo'lgan to'liq monolit va g'ishtli qurilish ishlari yuqori texnologiyalar bilan.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-angle-right"></i> Monolit va karkas qurilish</li>
+            <li><i class="fa-solid fa-angle-right"></i> Fasad bezak va izolyatsiya</li>
+            <li><i class="fa-solid fa-angle-right"></i> Sifat kafolati va sertifikat</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-couch"></i>
+          </div>
+          <h3 class="service-title">Interyer & Mebel Dizayni</h3>
+          <p class="service-text">
+            Xonadonning har bir metrini shinam va ergonomik qiluvchi mualliflik interyer yechimlari.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-angle-right"></i> Mebel joylashtirish sxemasi</li>
+            <li><i class="fa-solid fa-angle-right"></i> Yorug'lik va ranglar balansi</li>
+            <li><i class="fa-solid fa-angle-right"></i> Individual mebel ishlab chiqarish</li>
+          </ul>
+        </div>
+
+        <div class="service-card">
+          <div class="service-icon-box">
+            <i class="fa-solid fa-tree"></i>
+          </div>
+          <h3 class="service-title">Landshaft & Hovuzlar</h3>
+          <p class="service-text">
+            Hovli landshafti, avtomatik sug'orish tizimi, yozgi oshxona va zamonaviy infinity hovuzlar.
+          </p>
+          <ul class="service-list">
+            <li><i class="fa-solid fa-angle-right"></i> Hovuz va suv favvoralari</li>
+            <li><i class="fa-solid fa-angle-right"></i> Maysazor va manzarali daraxtlar</li>
+            <li><i class="fa-solid fa-angle-right"></i> Tungi landshaft yoritgichlari</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section (Interactive Portfolio) -->
+  <section class="projects-section" id="projects">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Bizning Loyihalar</div>
+        <h2 class="section-title">Amalga Oshirilgan Namunaviy Loyihalar</h2>
+        <p class="section-description">
+          So'nggi yillarda mijozlarimiz uchun bunyod etilgan eng go'zal villa va zamonaviy kottejlar katalogi.
+        </p>
+
+        <!-- Project Filters -->
+        <div class="project-filters">
+          <button class="filter-btn active" data-filter="all">Barchasi</button>
+          <button class="filter-btn" data-filter="villa">Hashamatli Villa</button>
+          <button class="filter-btn" data-filter="cottage">Zamonaviy Kottej</button>
+          <button class="filter-btn" data-filter="interior">Interyer Dizayn</button>
+        </div>
+      </div>
+
+      <div class="projects-grid" id="projects-grid">
+        <!-- Project 1 -->
+        <div class="project-card" data-category="villa" data-id="1">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=800&q=80" alt="Villa Milano">
+            <span class="project-tag">Villa</span>
+            <div class="project-overlay">
+              <button class="overlay-btn" onclick="openProjectModal(1)"><i class="fa-solid fa-eye"></i> Ko'rish</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-location"><i class="fa-solid fa-location-dot"></i> Toshkent, Qibray tumani</span>
+            <h3 class="project-title">Villa Milano Sunset</h3>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 480 m²</span>
+              <span><i class="fa-solid fa-bed"></i> 5 Xona</span>
+              <span><i class="fa-solid fa-water-ladder"></i> Hovuz</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-status completed">Bajarilgan</span>
+              <button class="btn-text" onclick="openProjectModal(1)">Batafsil <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 2 -->
+        <div class="project-card" data-category="cottage" data-id="2">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?auto=format&fit=crop&w=800&q=80" alt="Nordic Horizon">
+            <span class="project-tag">Kottej</span>
+            <div class="project-overlay">
+              <button class="overlay-btn" onclick="openProjectModal(2)"><i class="fa-solid fa-eye"></i> Ko'rish</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-location"><i class="fa-solid fa-location-dot"></i> Bo'stonliq, Burchmulla</span>
+            <h3 class="project-title">Nordic Panorama Residence</h3>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 320 m²</span>
+              <span><i class="fa-solid fa-bed"></i> 4 Xona</span>
+              <span><i class="fa-solid fa-mountain-sun"></i> Tog' manzarasi</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-status completed">Bajarilgan</span>
+              <button class="btn-text" onclick="openProjectModal(2)">Batafsil <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 3 -->
+        <div class="project-card" data-category="interior" data-id="3">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=800&q=80" alt="Royal Palm Interior">
+            <span class="project-tag">Interyer</span>
+            <div class="project-overlay">
+              <button class="overlay-btn" onclick="openProjectModal(3)"><i class="fa-solid fa-eye"></i> Ko'rish</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-location"><i class="fa-solid fa-location-dot"></i> Toshkent, Mirzo Ulug'bek</span>
+            <h3 class="project-title">Royal Minimalist Interior</h3>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 260 m²</span>
+              <span><i class="fa-solid fa-couch"></i> Premium mebel</span>
+              <span><i class="fa-solid fa-lightbulb"></i> Smart Home</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-status completed">Bajarilgan</span>
+              <button class="btn-text" onclick="openProjectModal(3)">Batafsil <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 4 -->
+        <div class="project-card" data-category="villa" data-id="4">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?auto=format&fit=crop&w=800&q=80" alt="Emerald Oasis">
+            <span class="project-tag">Villa</span>
+            <div class="project-overlay">
+              <button class="overlay-btn" onclick="openProjectModal(4)"><i class="fa-solid fa-eye"></i> Ko'rish</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-location"><i class="fa-solid fa-location-dot"></i> Samarqand, Registon yaqinida</span>
+            <h3 class="project-title">Emerald Oasis Villa</h3>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 650 m²</span>
+              <span><i class="fa-solid fa-bed"></i> 7 Xona</span>
+              <span><i class="fa-solid fa-spa"></i> Sauna & Hovuz</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-status completed">Bajarilgan</span>
+              <button class="btn-text" onclick="openProjectModal(4)">Batafsil <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 5 -->
+        <div class="project-card" data-category="cottage" data-id="5">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1580587771525-78b9dba3b914?auto=format&fit=crop&w=800&q=80" alt="Modern Lake House">
+            <span class="project-tag">Kottej</span>
+            <div class="project-overlay">
+              <button class="overlay-btn" onclick="openProjectModal(5)"><i class="fa-solid fa-eye"></i> Ko'rish</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-location"><i class="fa-solid fa-location-dot"></i> Toshkent viloyati, Chinoz</span>
+            <h3 class="project-title">Modern Waterfront Cottage</h3>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 290 m²</span>
+              <span><i class="fa-solid fa-bed"></i> 3 Xona</span>
+              <span><i class="fa-solid fa-water"></i> Suv bo'yi</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-status completed">Bajarilgan</span>
+              <button class="btn-text" onclick="openProjectModal(5)">Batafsil <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Project 6 -->
+        <div class="project-card" data-category="interior" data-id="6">
+          <div class="project-img-box">
+            <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&fit=crop&w=800&q=80" alt="Penthouse Living">
+            <span class="project-tag">Interyer</span>
+            <div class="project-overlay">
+              <button class="overlay-btn" onclick="openProjectModal(6)"><i class="fa-solid fa-eye"></i> Ko'rish</button>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-location"><i class="fa-solid fa-location-dot"></i> Toshkent City, Boulevard</span>
+            <h3 class="project-title">Skyline Penthouse Design</h3>
+            <div class="project-meta">
+              <span><i class="fa-solid fa-vector-square"></i> 380 m²</span>
+              <span><i class="fa-solid fa-couch"></i> Italiya marmari</span>
+              <span><i class="fa-solid fa-city"></i> Panorama oyna</span>
+            </div>
+            <div class="project-footer">
+              <span class="project-status completed">Bajarilgan</span>
+              <button class="btn-text" onclick="openProjectModal(6)">Batafsil <i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Process Section -->
+  <section class="process-section" id="process">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Ish Jarayoni</div>
+        <h2 class="section-title">G'oyadan Haqiqatgacha 4 Oddiy Qadam</h2>
+        <p class="section-description">
+          Biz sizning vaqtingizni va byudjetingizni qadrlagan holda shaffof va tizimli ishlaymiz.
+        </p>
+      </div>
+
+      <div class="process-steps">
+        <div class="process-step">
+          <div class="step-number">01</div>
+          <div class="step-icon"><i class="fa-solid fa-comments"></i></div>
+          <h4 class="step-title">Maslahat & Brif</h4>
+          <p class="step-text">Sizning istaklaringiz, maydon o'lchamlari va orzuingizdagi uslubni aniqlaymiz.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">02</div>
+          <div class="step-icon"><i class="fa-solid fa-pencil-ruler"></i></div>
+          <h4 class="step-title">3D Loyiha & Smeta</h4>
+          <p class="step-text">Fotorealistik 3D tasvirlar, aniq chizmalar va to'liq xarajatlar smetasini tuzamiz.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">03</div>
+          <div class="step-icon"><i class="fa-solid fa-trowel-bricks"></i></div>
+          <h4 class="step-title">Qurilish & Nazorat</h4>
+          <p class="step-text">Professional ustalar tomonidan barcha qurilish me'yorlariga rioya qilingan holda amalga oshirish.</p>
+        </div>
+
+        <div class="process-step">
+          <div class="step-number">04</div>
+          <div class="step-icon"><i class="fa-solid fa-key"></i></div>
+          <h4 class="step-title">Kalit Topshirish</h4>
+          <p class="step-text">To'liq tayyor, tozalangan va yashashga shay holda ob'ektni tantanali topshirish.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Video Banner Section -->
+  <section class="video-cta-section">
+    <div class="container">
+      <div class="video-banner-card">
+        <div class="video-overlay"></div>
+        <img src="https://images.unsplash.com/photo-1600607687920-4e2a09cf159d?auto=format&fit=crop&w=1200&q=80" alt="Video banner" class="video-bg-img">
+        <div class="video-cta-content">
+          <button class="pulse-play-btn" onclick="openVideoModal()" aria-label="Videoni ko'rish">
+            <i class="fa-solid fa-play"></i>
+          </button>
+          <h2>Qurilish Jarayonimizni Videoda Ko'ring</h2>
+          <p>Har bir g'isht va ustun orqasida yotgan mukammallik va mas'uliyat</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonials Section -->
+  <section class="testimonials-section" id="testimonials">
+    <div class="container">
+      <div class="section-header text-center">
+        <div class="section-tag">Fikrlar</div>
+        <h2 class="section-title">Mijozlarimiz Biz Haqimizda Nima Deydi?</h2>
+        <p class="section-description">
+          Biz yaratgan har bir xonadon o'z egalariga cheksiz quvonch va qulaylik baxsh etmoqda.
+        </p>
+      </div>
+
+      <div class="testimonials-grid">
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "VillaCraft jamoasi bilan Qibraydagi villamizni qurdik. Eng qoyil qolgan joyim — loyiha 3D chizmada qanday bo'lsa, hayotda undan ham a'lo darajada chiqdi. Muddatidan 2 hafta oldin topshirishdi!"
+          </p>
+          <div class="client-info">
+            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=120&q=80" alt="Jahongir Olimov" class="client-avatar">
+            <div>
+              <h4 class="client-name">Jahongir Olimov</h4>
+              <span class="client-role">Tadbirkor, Toshkent</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Biz uchun eng muhimi energiya tejamkorlik va zamonaviy fasad edi. VillaCraft arxitektorlari quyosh nuri tushishidan tortib, har bir burchak ergonomikasini hisobga olishgan. Katta rahmat!"
+          </p>
+          <div class="client-info">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="Nodira Rahimova" class="client-avatar">
+            <div>
+              <h4 class="client-name">Nodira Rahimova</h4>
+              <span class="client-role">Interyer dizayneri</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="testimonial-card">
+          <div class="stars">
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+            <i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">
+            "Burchmulladagi dam olish kottejimizni loyihalash va qurishda yordam berishdi. Tog' yonbag'rida murakkab relef bo'lishiga qaramay, monolit poydevor va panoramik oynalar ajoyib o'rnatildi."
+          </p>
+          <div class="client-info">
+            <img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=120&q=80" alt="Bobur Ismoilov" class="client-avatar">
+            <div>
+              <h4 class="client-name">Bobur Ismoilov</h4>
+              <span class="client-role">Investor, Samarqand</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact & Consultation Section -->
+  <section class="contact-section" id="contact">
+    <div class="container contact-container">
+      <div class="contact-info">
+        <div class="section-tag">Bog'lanish</div>
+        <h2 class="section-title">Loyihangizni Muhokama Qilamiz</h2>
+        <p class="section-description">
+          Bepul konsultatsiya olish yoki ofisimizga tashrif buyurish uchun so'rov qoldiring. Bizning bosh arxitektorimiz siz bilan 15 daqiqa ichida bog'lanadi.
+        </p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-phone"></i></div>
+            <div>
+              <span class="contact-label">Telefon:</span>
+              <a href="tel:+998712001122" class="contact-value">+998 (71) 200-11-22</a>
+              <a href="tel:+998901234567" class="contact-subvalue">+998 (90) 123-45-67</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-envelope"></i></div>
+            <div>
+              <span class="contact-label">Elektron pochta:</span>
+              <a href="mailto:info@villacraft.uz" class="contact-value">info@villacraft.uz</a>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div>
+              <span class="contact-label">Ofis manzili:</span>
+              <span class="contact-value">Toshkent sh., Amir Temur shox ko'chasi, 107-B</span>
+            </div>
+          </div>
+
+          <div class="contact-item">
+            <div class="contact-icon"><i class="fa-solid fa-clock"></i></div>
+            <div>
+              <span class="contact-label">Ish vaqti:</span>
+              <span class="contact-value">Dush - Shan: 09:00 - 19:00</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-socials">
+          <span class="social-label">Ijtimoiy tarmoqlar:</span>
+          <div class="social-links">
+            <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+            <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+            <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <div class="contact-form-card">
+        <h3 class="form-title">Bepul Konsultatsiya Olish</h3>
+        <p class="form-subtitle">Quyidagi formani to'ldiring va hisob-kitob smetasini oling</p>
+
+        <form id="consultation-form" onsubmit="handleFormSubmit(event)">
+          <div class="form-group">
+            <label for="user-name">Ismingiz *</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-user"></i>
+              <input type="text" id="user-name" name="name" placeholder="Masalan: Sardor Aliyev" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="user-phone">Telefon raqamingiz *</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-phone"></i>
+              <input type="tel" id="user-phone" name="phone" placeholder="+998 (90) 123-45-67" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="project-type">Qiziqqan xizmat turi</label>
+            <div class="input-wrapper">
+              <i class="fa-solid fa-list-check"></i>
+              <select id="project-type" name="type">
+                <option value="villa">Hashamatli Villa Qurilishi</option>
+                <option value="cottage">Kottej & Dala hovli</option>
+                <option value="interior">Interyer & Mebel Dizayni</option>
+                <option value="landscape">Landshaft & Hovuz</option>
+                <option value="consult">Faqat maslahat olish</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="user-message">Qo'shimcha izoh yoki maydon o'lchami</label>
+            <textarea id="user-message" name="message" rows="3" placeholder="Masalan: 6 sotix yer, 2 qavatli zamonaviy villa..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+            <span>So'rov yuborish</span>
+            <i class="fa-solid fa-paper-plane"></i>
+          </button>
+
+          <p class="form-privacy">
+            <i class="fa-solid fa-shield-halved"></i> Ma'lumotlaringiz maxfiyligi 100% kafolatlanadi.
+          </p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Project Modal -->
+  <div class="modal" id="project-modal">
+    <div class="modal-dialog">
+      <button class="modal-close" onclick="closeProjectModal()" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="modal-content" id="modal-project-content">
+        <!-- Injected via JavaScript -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Video Modal -->
+  <div class="modal" id="video-modal">
+    <div class="modal-dialog modal-video-dialog">
+      <button class="modal-close" onclick="closeVideoModal()" aria-label="Yopish">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div class="video-wrapper">
+        <iframe id="modal-video-iframe" 
+                src="" 
+                title="Arxitektura va Qurilish loyihasi" 
+                frameborder="0" 
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Success Toast Notification -->
+  <div class="toast" id="toast">
+    <i class="fa-solid fa-circle-check"></i>
+    <div class="toast-content">
+      <strong>Rahmat! So'rovingiz qabul qilindi.</strong>
+      <span>Mutaxassisimiz tez orada siz bilan bog'lanadi.</span>
+    </div>
+  </div>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" id="back-to-top" aria-label="Yuqoriga qaytish">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-col brand-col">
+        <a href="#home" class="logo">
+          <span class="logo-icon"><i class="fa-solid fa-shapes"></i></span>
+          <span class="logo-text">Villa<span class="highlight">Craft</span></span>
+        </a>
+        <p class="footer-desc">
+          O'zbekistonda zamonaviy arxitektura va hashamatli villalar qurilishida 15 yillik yetakchi kompaniya.
+        </p>
+        <div class="footer-socials">
+          <a href="#" aria-label="Telegram"><i class="fa-brands fa-telegram"></i></a>
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Tezkor Havolalar</h4>
+        <ul class="footer-links">
+          <li><a href="#home">Bosh sahifa</a></li>
+          <li><a href="#about">Biz haqimizda</a></li>
+          <li><a href="#services">Xizmatlarimiz</a></li>
+          <li><a href="#projects">Loyihalar katalogi</a></li>
+          <li><a href="#process">Ish jarayoni</a></li>
+          <li><a href="#contact">Aloqa</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4 class="footer-heading">Xizmatlar</h4>
+        <ul class="footer-links">
+          <li><a href="#services">Arxitektura loyihalash</a></li>
+          <li><a href="#services">3D vizualizatsiya</a></li>
+          <li><a href="#services">Villa qurilishi</a></li>
+          <li><a href="#services">Interyer dizayn</a></li>
+          <li><a href="#services">Landshaft & Hovuzlar</a></li>
+          <li><a href="#services">Mualliflik nazorati</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col newsletter-col">
+        <h4 class="footer-heading">Yangiliklarga obuna bo'ling</h4>
+        <p class="footer-desc">Yangi tayyor bo'lgan villa loyihalari va arxitektura tendentsiyalaridan xabardor bo'ling.</p>
+        <form class="newsletter-form" onsubmit="handleNewsletter(event)">
+          <input type="email" placeholder="Elektron pochtangiz..." required>
+          <button type="submit" aria-label="Obuna bo'lish"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+        <div class="footer-badges">
+          <span><i class="fa-solid fa-certificate"></i> ISO 9001 Sertifikatlangan</span>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container footer-bottom-container">
+        <p>&copy; 2026 VillaCraft Architecture & Construction. Barcha huquqlar himoyalangan.</p>
+        <div class="footer-legal">
+          <a href="#">Maxfiylik siyosati</a>
+          <a href="#">Foydalanish shartlari</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Script -->
+  <script src="script.js"></script>
+</body>
+</html>
